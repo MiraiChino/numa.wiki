@@ -31,6 +31,13 @@
 | EPSリビジョン                     | EPS = 当期純利益 / 発行済株式総数, リビジョンはよくわからない                                 | EPS：企業の成長性分析の指標の一つであり、1株に対して当期純利益がいくらあるのかを表している。                                                                                                                                                                                                                                                                                                                   | 
 | ボラティリティ（標準偏差）        | ヒストグラムの2次モーメント                                                                   | 収益のばらつきに影響します。                                                                                                                                                                                                                                                                                                                                                                                   | 
 
+原油
+ニュースのセンチメント
+業界別ETF
+衛星画像
+[Quandl · PyPI](https://pypi.org/project/Quandl/)
+[政府統計(e-Stat)](https://www.e-stat.go.jp/api/)
+
 # 参考
 - [株取引で知りたい銘柄分析のやり方【ファンダメンタル分析編】 | ナビナビ証券](https://navinavi-shoken.com/articles/stock-analysis)
 - [純利益とは？簡単にわかりやすく説明｜営業利益との違いも｜転職Hacks](https://ten-navi.com/hacks/article-414-32426)
