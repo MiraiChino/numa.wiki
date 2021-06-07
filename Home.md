@@ -37,6 +37,7 @@
 衛星画像
 [Quandl · PyPI](https://pypi.org/project/Quandl/)
 [政府統計(e-Stat)](https://www.e-stat.go.jp/api/)
+為替
 
 # 参考
 - [株取引で知りたい銘柄分析のやり方【ファンダメンタル分析編】 | ナビナビ証券](https://navinavi-shoken.com/articles/stock-analysis)
